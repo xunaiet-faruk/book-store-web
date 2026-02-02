@@ -4,7 +4,7 @@ import './Nav.css'
 const Nav = () => {
     return (
         <div>
-            <div className="navbar bg-base-100 shadow-sm container mx-auto">
+            <div className="navbar text-black shadow-sm container mx-auto">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -16,12 +16,12 @@ const Nav = () => {
                             
                         </ul>
                     </div>
-                    <Link to="/" className="btn btn-ghost text-xl font-bold">
+                    <Link to="/" className="hover:bg-gray-100 text-3xl font-bold">
                         Book Vibe
                     </Link>
                 </div>
                 <div className="navbar-center hidden lg:flex ">
-                    <ul className="menu menu-horizontal px-1 flex gap-16">
+                    <ul className="menu menu-horizontal px-1 flex gap-16 text-[16px] font-semibold">
                         <NavLink
                             to="/"
                             className={({ isActive }) => (isActive ? "border-2 px-3 py-1 rounded-md border-green-500 text-green-500" : "")}
