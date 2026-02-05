@@ -3,7 +3,7 @@ import React from 'react';
 const Banner = () => {
     return (
         <div className=''>
-            <div className='bg-[#dcdbd9] rounded-md mb-32 h-[700px]'>
+            <div className='bg-[#dcdbd9] rounded-md mb-20 h-[700px]'>
                <div className='flex justify-center items-center px-20 py-14'>
                     <div className='pt-20'>
                         <h1 className='text-[80px] text-black font-bold'>Book For Freshen Up </h1>
